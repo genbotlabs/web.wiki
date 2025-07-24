@@ -1,0 +1,1 @@
+[references](https://docs.aws.amazon.com/ko_kr/efs/latest/ug/wt1-getting-started.html#wt1-create-ec2-resources)
